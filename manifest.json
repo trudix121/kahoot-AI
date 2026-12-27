@@ -1,0 +1,28 @@
+{
+  "manifest_version": 2,
+  "name": "KAI - Kahoot AI",
+  "version": "1.0.0",
+  "description": "Nothing",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "kahootAI@trudix",
+      "strict_min_version": "109.0"
+    }
+  },
+  "permissions": [
+    "storage",
+    "https://generativelanguage.googleapis.com/*",
+    "activeTab"
+  ],
+  "browser_action": {
+    "default_title": "KAI - Kahoot AI",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "scripts": ["scraper.js"]
+  },
+  "icons": {
+  "48": "logo/48.png",
+  "96": "logo/96.png"
+}
+}
